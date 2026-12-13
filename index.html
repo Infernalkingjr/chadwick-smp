@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chadwick SMP</title>
+<meta name="description" content="News, rules and pictures from the Chadwick SMP Minecraft server.">
+<meta property="og:title" content="Chadwick SMP">
+<meta property="og:description" content="News, rules and pictures from the server.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'><path fill='%23e3cf86' d='M0 0h8v8H0z'/><path fill='%237b2b2b' d='M1 1h6v2H3v2h4v2H1z'/></svg>">
+<link rel="preload" href="fonts/Monocraft.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <picture><source media="(max-width:760px)" srcset="img/hero-phone.jpg" width="1000" height="1250"><img class="view" src="img/hero.jpg" width="2000" height="1125" alt="The capital city on Chadwick SMP, with its giant sandstone tower and a lion statue"></picture>
+  <nav aria-label="Main">
+    <a href="#news">News</a><a href="#rules">Rules</a><a href="#pictures">Pictures</a><a data-store href="#">Store</a>
+  </nav>
+  <div class="title">
+    <h1>Chadwick SMP</h1>
+    <p>Survival Minecraft with huge builds, where griefing is allowed. Hide your base.</p>
+  </div>
+</header>
+<main>
+  <section class="join" aria-label="How to join">
+    <p id="join"></p>
+    <p>Java Edition 26.2, 26.3 or 26.4</p>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <div class="news"><article id="lead"></article><ol id="older"></ol></div>
+  </section>
+
+  <section id="rules">
+    <h2>Rules</h2>
+    <p class="note">Type <kbd>/rules</kbd> in the game to see these any time.</p>
+    <div class="rules">
+      <ol id="no"></ol>
+      <div class="ok"><h3>Allowed</h3><ul id="yes"></ul></div>
+    </div>
+    <p class="note end">Break a rule and you can get muted, kicked or banned.</p>
+  </section>
+
+  <section id="pictures">
+    <h2>Pictures</h2>
+    <div id="grid"></div>
+  </section>
+
+  <section class="store">
+    <img src="img/vip.jpg" width="1920" height="1080" loading="lazy" alt="A Minecraft player waving in a field of grass and poppies">
+    <div>
+      <h2>Help keep the server running</h2>
+      <p>The server costs money to run. VIP puts a light blue tag on your name in chat and in the player list. It's just for looks, so nobody gets stronger by paying.</p>
+      <a class="button" data-store href="#">Open the store</a>
+      <p class="small">Under 18? Ask a parent before you buy anything.</p>
+    </div>
+  </section>
+</main>
+<footer><p>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p></footer>
+<dialog id="big" aria-label="Picture"><img alt=""><div><p></p><button type="button" autofocus>Close</button></div></dialog>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
