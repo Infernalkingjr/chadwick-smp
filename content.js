@@ -18,7 +18,7 @@ window.SITE = {
     { date: "2026-12-13", title: "Type /rules in the game", text: "The rules now show up in chat whenever you need them. They are also on this page." },
     { date: "2026-12-13", title: "Minecraft 26.4 works", text: "Updated your game? You can still join. Versions 26.2, 26.3 and 26.4 all work." },
     { date: "2026-12-13", title: "The store is open", text: "Get a [VIP] tag next to your name and help pay for the server." },
-    { date: "2026-12-06", title: "Space Valkyria III landed in the End", text: "A whole space city floats in the End, around 6240 450 6126. Bring an elytra." },
+    { date: "2026-12-06", title: "Space Valkyria III landed in the End", text: "A whole space city floats in the End. Bring an elytra." },
     { date: "2026-12-05", title: "A castle at spawn", text: "Spawn has a white castle with green roofs now. Please leave it standing." }
   ],
 
