@@ -51,6 +51,8 @@ kbd{background:#000;color:#fff;padding:.15rem .5rem}
 #grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,2.5vw,2.25rem)}
 #grid button{border:0;padding:0;background:none;color:inherit;text-align:left;cursor:zoom-in;font:inherit}
 #grid img{width:100%;aspect-ratio:16/9;object-fit:cover}
+#grid button:first-child:nth-last-child(odd){grid-column:1/-1}
+#grid button:first-child:nth-last-child(odd) img{aspect-ratio:2/1}
 #grid button:hover img{filter:brightness(1.08)}
 #grid span{display:block;margin-top:.6rem}
 #grid b{display:block;font-size:1.1rem}

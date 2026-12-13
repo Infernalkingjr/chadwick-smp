@@ -42,7 +42,8 @@ window.SITE = {
   ],
 
   pictures: [
-    { img: "img/valkyria.jpg", title: "Space Valkyria III", text: "The space city in the End" },
+    { img: "img/valkyria-inside.jpg", title: "Inside Space Valkyria III", text: "The tower in the middle of the space city" },
+    { img: "img/valkyria.jpg", title: "Space Valkyria III", text: "The whole space city in the End" },
     { img: "img/castle.jpg", title: "Spawn castle", text: "The white castle near where you start" },
     { img: "img/city-lions.jpg", title: "The lion statues", text: "In front of the tower in the capital city" },
     { img: "img/friends-sitting.jpg", title: "Hanging out", text: "Four players on a couch in the End" },
