@@ -12,6 +12,7 @@ window.SITE = {
       img: "img/city-air.jpg",
       alt: "The capital city seen from the air, with its tower, lion statues, parks and city wall"
     },
+    { date: "2026-12-13", title: "Two new giant cities", text: "The mafia city has a huge wall and five levels stacked on stone pillars. NullBase is a round black city, and you walk in through a giant skull. Where are they? Go exploring!" },
     { date: "2026-12-13", title: "The Underworld is open", text: "There is a new dimension under the Nether. Find a hole in the Nether floor with soul fire beside it and jump in. Look for ruins, graves and crystals. A portal near where you land takes you back." },
     { date: "2026-12-13", title: "The capital city is repaired", text: "The huge crater is gone. Over 2 million blocks are back: the houses, gardens, canal, red palace and tower. Please don't blow it up again!" },
     { date: "2026-12-13", title: "Test your mace skills", text: "Type /macehits start, then smash a dummy or a player. /macehits stop shows your hits, misses and best streak for elytra, trident and wind charge." },
@@ -46,6 +47,8 @@ window.SITE = {
   ],
 
   pictures: [
+    { img: "img/mafia-city.jpg", title: "The mafia city", text: "Five levels on pillars behind a giant wall" },
+    { img: "img/nullbase-gate.jpg", title: "The NullBase gate", text: "You walk in through the skull's mouth" },
     { img: "img/valkyria-inside.jpg", title: "Inside Space Valkyria III", text: "The tower in the middle of the space city" },
     { img: "img/valkyria.jpg", title: "Space Valkyria III", text: "The whole space city in the End" },
     { img: "img/castle.jpg", title: "Spawn castle", text: "The white castle near where you start" },
