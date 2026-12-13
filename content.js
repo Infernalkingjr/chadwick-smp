@@ -12,6 +12,7 @@ window.SITE = {
       img: "img/city-air.jpg",
       alt: "The capital city seen from the air, with its tower, lion statues, parks and city wall"
     },
+    { date: "2026-12-13", title: "New item: the Teleport Rod", text: "Turn a fishing rod and ender pearls into a rod that brings you back. Stand where you want to return to and type /fstp create 5. 1 pearl = 1 teleport. Cast it, then pull it in." },
     { date: "2026-12-13", title: "Type /rules in the game", text: "The rules now show up in chat whenever you need them. They are also on this page." },
     { date: "2026-12-13", title: "Minecraft 26.4 works", text: "Updated your game? You can still join. Versions 26.2, 26.3 and 26.4 all work." },
     { date: "2026-12-13", title: "The store is open", text: "Get a [VIP] tag next to your name and help pay for the server." },
