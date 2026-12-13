@@ -12,6 +12,7 @@ window.SITE = {
       img: "img/city-air.jpg",
       alt: "The capital city seen from the air, with its tower, lion statues, parks and city wall"
     },
+    { date: "2026-12-13", title: "The Underworld is open", text: "There is a new dimension under the Nether. Find a hole in the Nether floor with soul fire beside it and jump in. Look for ruins, graves and crystals. A portal near where you land takes you back." },
     { date: "2026-12-13", title: "The capital city is repaired", text: "The huge crater is gone. Over 2 million blocks are back: the houses, gardens, canal, red palace and tower. Please don't blow it up again!" },
     { date: "2026-12-13", title: "Test your mace skills", text: "Type /macehits start, then smash a dummy or a player. /macehits stop shows your hits, misses and best streak for elytra, trident and wind charge." },
     { date: "2026-12-13", title: "New item: the Teleport Rod", text: "Turn a fishing rod and ender pearls into a rod that brings you back. Stand where you want to return to and type /fstp create 5. 1 pearl = 1 teleport. Cast it, then pull it in." },
