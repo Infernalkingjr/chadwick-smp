@@ -5,6 +5,16 @@ window.SITE = {
   store: "https://infernalkingjr.github.io/chadwick-store/",
 
   news: [
+    { date: "2026-12-21", title: "The death ban", text: "When the death ban is on, dying gets you banned for 2 days. Admins switch it on and off, so ask in chat before you do something risky." },
+    { date: "2026-12-21", title: "Boats can be led with people inside", text: "Put a lead on a boat and pull it, even if your friends are sitting in it. This one is brand new, so tell an admin if it acts weird." },
+    { date: "2026-12-21", title: "Smoother flying", text: "The big freezes from flying into brand new land should be much smaller now. If the game pulls you back for a moment, the land ahead is still loading." },
+    { date: "2026-12-21", title: "Hardcore hearts", text: "Everyone has hardcore hearts now. It is only a new look. You still respawn like normal." },
+    { date: "2026-12-20", title: "Spend your netherite", text: "A Netherite Trader now stands at spawn and takes netherite blocks for totems, god apples, an elytra, a heavy core and more. Feeling lucky? Throw netherite blocks at the lottery shrine next to the trader. Most throws win nothing, so don't bet what you need." },
+    { date: "2026-12-20", title: "Store your inventory with /invensave", text: "Type /invensave to put everything you carry away safely. Type it again to get it back. It does not work during a fight." },
+    { date: "2026-12-19", title: "A brand new spawn", text: "Spawn is now a huge white castle with a village around it. Please leave it standing!" },
+    { date: "2026-12-18", title: "TVs in the game", text: "You can watch videos together on big screens. You need the Inferno TV mod to see them, so ask an admin for it." },
+    { date: "2026-12-17", title: "Merchant City is open", text: "A new city full of streets to explore. The easiest way there is the metro." },
+    { date: "2026-12-13", title: "The metro is running", text: "An underground train line links spawn and the big cities. Put a minecart on the track, sit down, press the button and hold W." },
     {
       date: "2026-12-13",
       title: "The capital city is open",
