@@ -19,6 +19,29 @@ const rule = ([name, why]) => el('li', {}, el('b', { textContent: name }), el('s
 $('#no').append(...S.notAllowed.map(rule));
 $('#yes').append(...S.allowed.map(rule));
 
+$('#regulars').append(...S.regulars.map(([name, where]) => el('li', {}, el('b', { textContent: name }), where)));
+
+// How many letters differ, for names that only look like a bot's.
+const apart = (a, b) => {
+  let row = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) row = row.reduce((r, _, j) => [...r, j ? Math.min(r[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] !== b[j - 1])) : i], []);
+  return row[b.length];
+};
+function lookUp(typed) {
+  const name = typed.trim().replace(/^@/, ''), low = name.toLowerCase();
+  if (!name) return ['', 'Type a name first.'];
+  if (!/^\.?\w{1,20}$/.test(name)) return ['', "That isn't a Minecraft name. Names only have letters, numbers and _."];
+  if (window.BOTS.army.includes(low)) return ['yes', `Yes, ${name} is a bot. It belongs to someone's pirate army.`];
+  if (window.BOTS.bots.includes(low)) return ['yes', `Yes, ${name} is a bot.`];
+  const close = S.regulars.map(r => r[0]).find(n => apart(low, n.toLowerCase()) <= 2);
+  return ['no', `${name} is not one of our bots.` + (close ? ` ${close} is one, so check the spelling.` : '')];
+}
+$('#look').onsubmit = e => {
+  e.preventDefault();
+  const [kind, text] = lookUp($('#who').value);
+  Object.assign($('#answer'), { className: kind, textContent: text });
+};
+
 const big = $('#big');
 $('#grid').append(...S.pictures.map(p => {
   const b = el('button', { type: 'button' }, el('img', { src: p.img, alt: p.title, loading: 'lazy', width: 1600, height: 900 }), el('span', {}, el('b', { textContent: p.title }), p.text));

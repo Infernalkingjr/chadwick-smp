@@ -56,6 +56,12 @@ window.SITE = {
     ["Duping", "As long as it does not lag the server."]
   ],
 
+  // The bots people meet in the cities. Every other name comes from bots.js.
+  regulars: [
+    ["Sonrojado", "Lives in the capital city"],
+    ["TheWitness", "Lives at spawn"]
+  ],
+
   pictures: [
     { img: "img/mafia-city.jpg", title: "The mafia city", text: "Five levels on pillars behind a giant wall" },
     { img: "img/nullbase-gate.jpg", title: "The NullBase gate", text: "You walk in through the skull's mouth" },

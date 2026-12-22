@@ -48,6 +48,19 @@ kbd{background:#000;color:#fff;padding:.15rem .5rem}
 #yes li::before{content:"+";font-family:Monocraft,monospace;color:#55ff55;grid-row:span 2}
 #yes li+li{margin-top:1.1rem}
 
+#bots>p{max-width:62ch}
+#look{margin:2rem 0 2.5rem;max-width:34rem}
+#look label{display:block;font-weight:600;margin-bottom:.4rem}
+#look div{display:flex}
+#look input{flex:1;min-width:0;border:2px solid var(--ink);border-right:0;border-radius:0;background:#fff;color:inherit;font:inherit;padding:.6rem .8rem}
+#look button{border:0;background:var(--brick);color:#fff;padding:.6rem 1.1rem;font-size:1rem;cursor:pointer}
+#answer{min-height:1.55em;margin-top:.8rem;font-weight:600;overflow-wrap:anywhere}
+#answer.yes{color:var(--brick)}
+#answer.no{color:#1c6330}
+#bots h3{font-size:1.2rem;margin-bottom:.75rem}
+#regulars{display:flex;flex-wrap:wrap;gap:1rem 3rem}
+#regulars b{display:block;font-size:1.1rem}
+
 #grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,2.5vw,2.25rem)}
 #grid button{border:0;padding:0;background:none;color:inherit;text-align:left;cursor:zoom-in;font:inherit}
 #grid img{width:100%;aspect-ratio:16/9;object-fit:cover}

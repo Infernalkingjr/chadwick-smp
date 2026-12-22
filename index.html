@@ -15,7 +15,7 @@
 <header class="hero">
   <picture><source media="(max-width:760px)" srcset="img/hero-phone.jpg" width="1000" height="1250"><img class="view" src="img/hero.jpg" width="2000" height="1125" alt="The capital city on Chadwick SMP, with its giant sandstone tower and a lion statue"></picture>
   <nav aria-label="Main">
-    <a href="#news">News</a><a href="#rules">Rules</a><a href="#pictures">Pictures</a><a data-store href="#">Store</a>
+    <a href="#news">News</a><a href="#rules">Rules</a><a href="#bots">Bots</a><a href="#pictures">Pictures</a><a data-store href="#">Store</a>
   </nav>
   <div class="title">
     <h1>Chadwick SMP</h1>
@@ -43,6 +43,18 @@
     <p class="note end">Break a rule and you can get muted, kicked or banned.</p>
   </section>
 
+  <section id="bots">
+    <h2>Is that player a bot?</h2>
+    <p>Some players here are bots, so there's someone around when it's quiet. If you seriously ask one that chats, it says yes. You can also look up a name here, or type <kbd>/isbot</kbd> and the name in the game.</p>
+    <form id="look">
+      <label for="who">Player name</label>
+      <div><input id="who" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40"><button>Look up</button></div>
+      <p id="answer" role="status"></p>
+    </form>
+    <h3>Bots you'll meet a lot</h3>
+    <ul id="regulars"></ul>
+  </section>
+
   <section id="pictures">
     <h2>Pictures</h2>
     <div id="grid"></div>
@@ -61,6 +73,7 @@
 <footer><p>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p></footer>
 <dialog id="big" aria-label="Picture"><img alt=""><div><p></p><button type="button" autofocus>Close</button></div></dialog>
 <script src="content.js"></script>
+<script src="bots.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
